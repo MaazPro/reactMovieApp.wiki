@@ -15,6 +15,7 @@
 ***
 
 * The api url that is used to access data from the api with the key. This url is used from within the component to fetch data.
+
 ![image](https://user-images.githubusercontent.com/32775876/233740306-5632735a-24b9-4ba4-9715-b41d711399f3.png)
 
 ***
