@@ -2,4 +2,9 @@
 
 `import App from './App';`
 
+***
 
+
+* Imports the 'App.js' file.
+
+`import App from './App';`
