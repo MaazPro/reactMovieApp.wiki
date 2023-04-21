@@ -19,7 +19,8 @@
 
 ***
 
-* Static data that is used for testing. This data is extracted from the api
+* Static data that is used for testing. This data is extracted from the api.
+
 ![image](https://user-images.githubusercontent.com/32775876/233740703-d3eabb7d-0e2b-42ef-8c46-829f3591e4b3.png)
 
 ***
