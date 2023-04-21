@@ -19,5 +19,11 @@
 
 ***
 
+* Static data that is used for testing. This data is extracted from the api
+![image](https://user-images.githubusercontent.com/32775876/233740703-d3eabb7d-0e2b-42ef-8c46-829f3591e4b3.png)
+
+***
+* Functional component named App
+![image](https://user-images.githubusercontent.com/32775876/233740798-dd11957d-ecc0-4a33-8b37-ba36124f2fd8.png)
 
 
