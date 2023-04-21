@@ -18,9 +18,6 @@
 ![image](https://user-images.githubusercontent.com/32775876/233740306-5632735a-24b9-4ba4-9715-b41d711399f3.png)
 
 ***
-* Static data that is used for testing. This data is extracted from the api.
-![image](https://user-images.githubusercontent.com/32775876/233740384-97b8c759-1594-47c6-9feb-b24a8fbcd59c.png)
 
-***
 
 
