@@ -99,6 +99,20 @@
 
 ***
 
+* The image tag is the magnifying glass that is to the right of the input field.
 
+* The on click event is used because it is also used as a button.
+
+* event uses the  dynamic state. This changes the state as the button is clicked.
+
+![image](https://user-images.githubusercontent.com/32775876/233866137-c1ee9b30-b242-4104-bea6-de5d50ec07d7.png)
+
+***
+
+* The useEffect hook that accepts a callback function and an empty array. This hook sets the initial state when the page is refreshed.
+
+![image](https://user-images.githubusercontent.com/32775876/233866167-593afe6e-2bdf-4dc4-84b5-01e74034f394.png)
+
+***
 
 
