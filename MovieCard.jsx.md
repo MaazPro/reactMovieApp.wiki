@@ -21,4 +21,6 @@
 
 * The div tag on line 16 holds the span element which displays the movie type. Another element is the h3 tag which displays movie title.
 
-*
+![image](https://user-images.githubusercontent.com/32775876/233865775-eafdfc29-cbf2-4f8b-89c8-27e37e79f0c8.png)
+
+***
