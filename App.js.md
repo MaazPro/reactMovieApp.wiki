@@ -41,3 +41,21 @@
 
 ***
 
+* Use State hook.
+
+* There are 2 useState hooks used in this project. This function implements the fetch api to access the data. It first makes the call.
+
+* The  function implements the fetch api to access the data. It first makes the call.
+
+* This method accepts a string parameter which is the movie name that is concatenated to the Url.
+
+* Waits for a response and captures it in the 'data' constant in Json format.
+
+*  sets the initial state and fetches the movie data from the Api.
+
+![image](https://user-images.githubusercontent.com/32775876/233865351-90da84c9-7f3e-4ee4-8698-b4b67a28f9da.png)
+
+
+***
+
+***
