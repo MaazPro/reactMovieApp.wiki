@@ -64,3 +64,41 @@
 ![image](https://user-images.githubusercontent.com/32775876/233865411-4c4a89a2-c6c4-4bd2-879d-4a59aef2ed8c.png)
 
 ***
+
+* This code block here calls the described earlier.
+
+* This" " is an if statement that checks if the length is greater than 0. If it evaluates to true then the movie card is rendered on the screen.
+
+* Else block of the if statement. If the condition evaluates to false then this block of code  is triggered.
+
+* The  function allows to map over an array and obtain single movie object in each iteration of the callback function.
+
+* This allows to dynamically loop over movies array that is fetched from an Api. Each individual object is dynamically passed as a prop to movie card.
+
+* Card card component is called on line 56.
+
+![image](https://user-images.githubusercontent.com/32775876/233865908-460fed5f-bfea-4a13-93c7-b24abf0b3e36.png)
+
+***
+
+* The second useState hook is used for the search functionality.
+
+* The initial state of the hook is empty because the value is passed to it from the input field.
+
+![image](https://user-images.githubusercontent.com/32775876/233865944-5ab65763-a3c9-482f-9bf0-5d648159cc2a.png)
+
+***
+
+* The input field on line 38 that takes in string values from the user.
+
+* The value is saved in the variable searchTerm on line 40.
+
+* onChange event sets the value for the useState hook. This data is used as an argument to set the state value.
+
+![image](https://user-images.githubusercontent.com/32775876/233866001-b07ad812-25c4-45f4-b003-17f02215acc2.png)
+
+***
+
+
+
+
