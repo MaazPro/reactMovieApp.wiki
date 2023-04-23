@@ -57,5 +57,10 @@
 
 
 ***
+* This div is the root container that holds all the elements.
+
+* Header of the page that is displayed at the top.
+
+![image](https://user-images.githubusercontent.com/32775876/233865411-4c4a89a2-c6c4-4bd2-879d-4a59aef2ed8c.png)
 
 ***
