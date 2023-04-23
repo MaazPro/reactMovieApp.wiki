@@ -32,3 +32,12 @@
 
 ***
 
+* Use State hook.
+
+* There are 2 useState hooks used in this project.
+
+![image](https://user-images.githubusercontent.com/32775876/233865299-eb52c731-565d-4dfe-8ed9-83094454bfeb.png)
+
+
+***
+
