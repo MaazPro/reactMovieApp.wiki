@@ -31,7 +31,20 @@
 
 * Static data that is used for testing. This data is extracted from the api.
 
-![image](https://user-images.githubusercontent.com/32775876/233740703-d3eabb7d-0e2b-42ef-8c46-829f3591e4b3.png)
+`10     const movie1 = {`
+
+`11         "Title": "Amazing Spiderman Syndrome",`
+
+`12         "Year": "2012",`
+
+`13         "imdbID": "tt2586634",`
+
+`14         "Type": "movie",`
+
+`15         "Poster": "N/A"`
+
+`16     }`
+
 
 ***
 * Functional component named App.
