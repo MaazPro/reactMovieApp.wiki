@@ -75,17 +75,17 @@
 
 *  sets the initial state and fetches the movie data from the Api.
 
-`23         const searchMovies = async (title) => {
+`23         const searchMovies = async (title) => {`
 
-24             const response = await fetch(`${API_URL}&s=${title}`); // calling the API
+`24             const response = await fetch(`${API_URL}&s=${title}`); // calling the API`
 
-25             const data = await response.json();
+`25             const data = await response.json();`
 
-26             // console.log(data.Search);
+`26             // console.log(data.Search);`
 
-27             setMovies(data.Search);
+`27             setMovies(data.Search);`
 
-28         }`
+`28         }`
 
 
 ***
