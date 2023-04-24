@@ -4,7 +4,17 @@
 
 * The border-box value for box-sizing makes sure that the total width and height of an element include its content, padding, and border.
 
-![image](https://user-images.githubusercontent.com/32775876/233866226-037d1e39-0d10-4cb1-86cb-9c11c41027a7.png)
+`3      `
+
+`4      * {`
+
+`5        margin: 0;`
+
+`6        border: 0;`
+
+`7        box-sizing: border-box;`
+
+`8      }`
 
 ***
 
@@ -12,7 +22,16 @@
 
 * --font-roboto and --font-raleway are defined as variables with the values "Roboto Slab", serif and "Raleway", sans-serif which can be used throughout the document.
 
-![image](https://user-images.githubusercontent.com/32775876/233866288-71828c62-259c-4a1d-aeb5-32bd3c9a22be.png)
+`9     `
+ 
+`10     :root {
+
+`11       --font-roboto: "Roboto Slab", serif;`
+
+`12       --font-raleway: "Raleway", sans-serif;`
+
+`13     }`
+
 
 ***
 
@@ -23,7 +42,13 @@ This means that the body element will have the Roboto Slab font family applied t
 
 * The background-color property is set to #212426, which is a dark gray color value. This will set the background color of the body element to a dark gray color.
 
-![image](https://user-images.githubusercontent.com/32775876/233866316-a2279648-b8c9-445b-bc12-e198e3ecc2e6.png)
+`15     body {`
+
+`16       font-family: var(--font-roboto);`
+
+`17       background-color: #212426;`
+
+`18     }`
 
 ***
 
@@ -41,7 +66,21 @@ This means that the body element will have the Roboto Slab font family applied t
 
 * By using the display: flex and other flex properties, this CSS code snippet creates a flexible and responsive layout for the .app element, making it easy to center and stack content vertically within the element.
 
-![image](https://user-images.githubusercontent.com/32775876/233866364-2c3824ed-0446-4b25-b196-92bbe36e9af1.png)
+`20     .app {`
+
+`21       padding: 4rem;`
+
+`22     `
+
+`23       display: flex;`
+
+`24       justify-content: center;`
+
+`25       align-items: center;`
+
+`26       flex-direction: column;`
+
+`27     }`
 
 ***
 
@@ -66,7 +105,31 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * width: fit-content; sets the width of the h1 element to the minimum width required to fit the content of the element. This ensures that the gradient background color is applied only to the width of the text and not the entire element.
 
-![image](https://user-images.githubusercontent.com/32775876/233866450-ebfc2334-a2e5-4788-8d45-be98ec2172a9.png)
+`29     h1 {`
+
+`30       font-size: 3rem;`
+
+`31       letter-spacing: 0.9px;`
+
+`32       background: linear-gradient(`
+
+`33         90deg,`
+
+`34         rgba(249, 211, 180, 1) 0%,`
+
+`35         rgba(249, 211, 180, 0) 100%`
+
+`36       );`
+
+`37       background-clip: text;`
+
+`38       -webkit-background-clip: text;`
+
+`39       -webkit-text-fill-color: transparent;`
+
+`40       width: fit-content;`
+
+`41     }`
 
 ***
 
@@ -90,7 +153,33 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * box-shadow is a CSS property that adds a shadow effect to an element. It works similarly to -webkit-box-shadow, but without the vendor-specific prefix.
 
-![image](https://user-images.githubusercontent.com/32775876/233866531-47d6689f-d579-4f5b-bf4a-02b383c11e79.png)
+`43     .search {`
+
+`44       width: 71%;`
+
+`45       margin: 4rem 0 2rem;`
+
+`46     `
+
+`47       display: flex;`
+
+`48       align-items: center;`
+
+`49       justify-content: center;`
+
+`50     `
+
+`51       padding: 1.5rem 1.75rem;`
+
+`52       border-radius: 3rem;`
+
+`53       background: #1f2123;`
+
+`54       -webkit-box-shadow: 5px 5px 7px #1c1d1f, -5px -5px 7px #222527;`
+
+`55       box-shadow: 5px 5px 7px #1c1d1f, -5px -5px 7px #222527;`
+
+`56     }`
 
 ***
 
@@ -112,7 +201,28 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * The backgroud color is set to the hex value of #1f2123.
 
-![image](https://user-images.githubusercontent.com/32775876/233866583-3d5099c5-b3b0-47d8-88dc-3e7b4dd4d7ac.png)
+`58     .search input {`
+
+`59       flex: 1;`
+
+`60       border: none;`
+
+`61       font-size: 1.5rem;`
+
+`62       font-family: var(--font-raleway);`
+
+`63       font-weight: 500;`
+
+`64       padding-right: 1rem;`
+
+`65     `
+`66       outline: none;`
+
+`67       color: #a1a1a1;`
+
+`68       background: #1f2123;`
+
+`69     }`
 
 ***
 
@@ -120,7 +230,17 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * The cursor property allows the mouse to change to a pointer when it hovers over the image.
 
-![image](https://user-images.githubusercontent.com/32775876/233866645-154a70e9-5fa3-4e17-a17d-d7d95ef0eb76.png)
+`71     .search img {`
+
+`72       width: 35px;`
+
+`73       height: 35px;`
+
+`74       cursor: pointer;`
+
+`75     }`
+
+`76     `
 
 ***
 
@@ -136,7 +256,22 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * align-items: center; centers the child elements vertically within the container.
 
-![image](https://user-images.githubusercontent.com/32775876/233866679-5e9608fc-ab08-4dd7-8277-95f37c20c943.png)
+`92     .empty {`
+
+`93       width: 100%;`
+
+`94       margin-top: 3rem;`
+
+`95     `
+
+`96       display: flex;`
+
+`97       justify-content: center;`
+
+`98       align-items: center;`
+
+`99     }`
+   
 
 ***
 
@@ -146,7 +281,15 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * The font-family is set to the variable of --font-raleway which was defined earlier in the project.
 
-![image](https://user-images.githubusercontent.com/32775876/233866706-03c886d6-a43c-4e74-a3df-bf8396d9f5b3.png)
+`101    .empty h2 {`
+
+`102      font-size: 1.25rem;`
+
+`103      color: #f9d3b4;`
+
+`104      font-family: var(--font-raleway);`
+
+`105    }`   
 
 ***
 
@@ -164,7 +307,23 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * flex-wrap: wrap; allows the child elements to wrap to the next line if there is not enough horizontal space.
 
-![image](https://user-images.githubusercontent.com/32775876/233866743-78af98bd-d170-45d8-b9df-a5eb968c68d0.png)
+`107    .container {`
+
+`108      width: 100%;`
+
+`109      margin-top: 3rem;`
+
+`110    `
+
+`111      display: flex;`
+
+`112      justify-content: center;`
+
+`113      align-items: center;`
+
+`114      flex-wrap: wrap;`
+
+`115    }`
 
 ***
 
@@ -186,7 +345,31 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * box-shadow: 0px 13px 10px -7px rgba(0, 0, 0, 0.1): Adds a box shadow to the element, with a horizontal offset of 0 pixels, a vertical offset of 13 pixels, a blur radius of 10 pixels, a spread radius of -7 pixels, and a color of rgba(0, 0, 0, 0.1). This gives the element a subtle drop shadow effect.
 
-![image](https://user-images.githubusercontent.com/32775876/233866784-9fbf709c-3dfd-4301-b881-ae39f46fc810.png)
+`117    .movie {`
+
+`118      width: 310px;`
+
+`119      height: 460px;`
+
+`120      margin: 1.5rem;`
+
+`121    `
+`122      position: relative;`
+
+`123      border-radius: 12px;`
+
+`124      overflow: hidden;`
+
+`125      border: none;`
+
+`126    `
+
+`127      transition: all 0.4s cubic-bezier(0.175, 0.885, 0, 1);`
+
+`128      box-shadow: 0px 13px 10px -7px rgba(0, 0, 0, 0.1);`
+
+`129    }`
+   
 
 ***
 
@@ -204,7 +387,22 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * color: #f9d3b4;: Sets the text color of the element to a light peach color.
 
-![image](https://user-images.githubusercontent.com/32775876/233866821-5fca8e86-19ba-4c4c-8e74-83c25890eb46.png)
+`131    .movie div:nth-of-type(1) {`
+
+`132      position: absolute;`
+
+`133      padding: 16px;`
+
+`134      width: 100%;`
+
+`135      opacity: 0;`
+
+`136      top: 0;`
+
+`137      color: #f9d3b4;`
+
+`138    }`
+    
 
 ***
 
@@ -214,7 +412,14 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * transform: scale(1.05, 1.05); scales up the size of the .movie element by 5% on both the X and Y axis, creating a zoom-in effect when the user hovers over it.
 
-![image](https://user-images.githubusercontent.com/32775876/233866860-ee1d6033-65a1-4a69-af5c-7d5a950c645a.png)
+`140    .movie:hover {`
+
+`141      box-shadow: 0px 30px 18px -8px rgba(0, 0, 0, 0.1);`
+
+`142      transform: scale(1.05, 1.05);`
+
+`143    }`
+
 
 ***
 
@@ -224,7 +429,14 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * height: 100%; sets the height of the second div to 100% of its container.
 
-![image](https://user-images.githubusercontent.com/32775876/233866892-9bdadd81-4e20-4e01-9aae-57fbae8e50e3.png)
+`145    .movie div:nth-of-type(2) {`
+
+`146      width: 100%;`
+
+`147      height: 100%;`
+
+`148    }`
+    
 
 ***
 
@@ -234,7 +446,13 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * This ensures that the movie poster image will fill the entire div and be properly displayed.
 
-![image](https://user-images.githubusercontent.com/32775876/233866937-87edaf59-23d8-4c77-9c6a-6931a23985dc.png)
+`150    .movie div:nth-of-type(2) img {`
+
+`151      height: 100%;`
+
+`152      width: 100%;`
+
+`153    }`
 
 ***
 
@@ -250,13 +468,45 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * bottom: 0; right: 0; left: 0;: Positions the element at the bottom of its containing block and stretches it to fill the entire width of the containing block.
 
-![image](https://user-images.githubusercontent.com/32775876/233866975-a6ffdc5b-977c-48a9-bd24-f3a882053cb5.png)
+`155    .movie div:nth-of-type(3) {`
+
+`156      z-index: 2;`
+
+`157      background-color: #343739;`
+
+`158      padding: 16px 24px 24px 24px;`
+
+`159    `
+
+`160      position: absolute;`
+
+`161      bottom: 0;`
+
+`162      right: 0;`
+
+`163      left: 0;`
+
+`164    }`
 
 ***
 
 * This CSS code targets the span element inside the third div child element of the .movie element. It sets the font family to "Raleway" with a fallback to sans-serif if the font is not available. The text is transformed to uppercase with a font size of 13 pixels. The letter-spacing property specifies the space between each character. The font weight is set to 500 which is semi-bold and the color of the text is set to #f0f0f0 which is a light gray color.
 
-![image](https://user-images.githubusercontent.com/32775876/233866997-18faa62f-ae4b-47a5-b490-a73a8ea61c64.png)
+`166    .movie div:nth-of-type(3) span {`
+
+`167      font-family: "Raleway", sans-serif;`
+
+`168      text-transform: uppercase;`
+
+`169      font-size: 13px;`
+
+`170      letter-spacing: 2px;`
+
+`171      font-weight: 500;`
+
+`172      color: #f0f0f0;`
+
+`173    }`
 
 ***
 
@@ -265,7 +515,15 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * margin-top, font-family, and color are applied to the targeted h3 element. The margin-top property sets the top margin of the h3 element to 5 pixels, the font-family property specifies the font family to be used for the h3 element as "Roboto Slab",
 and the color property sets the color of the text inside the h3 element to #f9d3b4, which is a light shade of orange.
 
-![image](https://user-images.githubusercontent.com/32775876/233867026-3aa2a10f-7d0e-4cbd-b1ce-856f22d76a72.png)
+`175    .movie div:nth-of-type(3) h3 {`
+
+`176      margin-top: 5px;`
+
+`177      font-family: "Roboto Slab", serif;`
+
+`178      color: #f9d3b4;`
+
+`179    }`
 
 ***
 
@@ -275,7 +533,14 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 
 * The CSS properties height and opacity are then applied to the targeted div element. The height property sets the height of the div element to 100%, which will cause it to expand to the full height of its parent element. The opacity property sets the opacity of the div element to 0.3, which will make it slightly transparent.
 
-![image](https://user-images.githubusercontent.com/32775876/233867049-35f5c0f9-0493-4ffe-8f9c-8a22e77ea113.png)
+`181    .movie:hover div:nth-of-type(2) {`
+
+`182      height: 100%;`
+
+`183      opacity: 0.3;`
+
+`184    }`
+
 
 ***
 
@@ -285,7 +550,12 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 
 * The CSS property background-color is then applied to the targeted div element, setting its background color to transparent.
 
-![image](https://user-images.githubusercontent.com/32775876/233867083-96028327-cf9a-4794-8e55-01d83fca0f41.png)
+`186    .movie:hover div:nth-of-type(3) {`
+
+`187      background-color: transparent;`
+
+`188    }`
+
 
 ***
 
@@ -295,19 +565,28 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 
 * The CSS property opacity is then applied to the targeted div element, setting its opacity to 1. This will make the element fully opaque.
 
-![image](https://user-images.githubusercontent.com/32775876/233867113-e82f9501-c6e6-4333-b7dc-0971a81ec11c.png)
+`190    .movie:hover div:nth-of-type(1) {`
+
+`191      opacity: 1;`
+
+`192    }`
+   
 
 ***
 
 * @media is a rule in CSS that enables to apply styles only when certain conditions are met. The condition is that the screen width must be less than or equal to 600 pixels.
 
-![image](https://user-images.githubusercontent.com/32775876/233867141-af054a95-98aa-4787-90c1-abe54c205b4f.png)
+`194    @media screen and (max-width: 600px) {`
 
 ***
 
 * Upon meeting the max-width limit of 600px this will implement the targetted class of .app. It will set its spacing from the top and bottom to 4rem. It will set the spacing from its right and left to 2rem.
 
-![image](https://user-images.githubusercontent.com/32775876/233867172-3a7b80f2-384f-4a0d-a050-7d6ad42c7ab5.png)
+`195      .app {`
+
+`196        padding: 4rem 2rem;`
+
+`197      }`
 
 ***
 
@@ -315,43 +594,80 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 
 * It will the set its width to span the entire width of the screen. This is the reason why the user only sees the input field at the top of the screen to its maximum width.
 
-![image](https://user-images.githubusercontent.com/32775876/233867202-e4b8113f-5909-4606-970e-39e888c2d76c.png)
+`199      .search {`
+
+`200        padding: 1rem 1.75rem;`
+
+`201        width: 100%;`
+
+`202      }`
 
 ***
 
 * This targets the input field nested inside the div element with a class name of search. It sets its font size to 1rem.
 
-![image](https://user-images.githubusercontent.com/32775876/233867229-256b26cb-4a82-474e-826b-a74fedb89470.png)
+`204      .search input {`
+
+`205        font-size: 1rem;`
+
+`206      }`
 
 ***
 
 * This targets the img element nested inside of the search div. It is the icon on the side of the input field. The width and height of the icon is set to 20px once the screen width is of 600px.
 
-![image](https://user-images.githubusercontent.com/32775876/233867264-488e3fcd-7597-4e89-9d29-3949bd5bf443.png)
+`208      .search img {`
+
+`209        width: 20px;`
+
+`210        height: 20px;`
+
+`211      }`
 
 ***
 
 * It sets the padding of the .app element to 4rem (4 times the value of the font-size of the element) at the top and bottom, and 1rem (1 times the value of the font-size of the element) on the left and right when the screen width is less than or equal to 400 pixels.
+    
+`214    @media screen and (max-width: 400px) {`
 
-![image](https://user-images.githubusercontent.com/32775876/233867289-0f837739-9ee8-40ec-90f4-3cdebb334834.png)
+`215      .app {`
+
+`216        padding: 4rem 1rem;`
+
+`217      }`
+    
 
 ***
 
 * Here, screen refers to the device's screen, and max-width: 400px is a condition that specifies the maximum width of the screen that the styles within the media query should apply to. Here the the font size of the H1 tag will be set to 2rem once the condition of 400px of width of the screen is met.
 
-![image](https://user-images.githubusercontent.com/32775876/233867313-c607dd8d-8915-4df8-8d8f-598ea1d94c1f.png)
+`219      h1 {`
+
+`220        font-size: 2rem;`
+
+`221      }`
 
 ***
 
 * The margin space from the top of the div with the class name of container.
 
-![image](https://user-images.githubusercontent.com/32775876/233867358-8a08501d-db59-485a-9015-9f37911cbed6.png)
+`223      .container {`
+
+`224        margin-top: 2rem;`
+
+`225      }`
 
 ***
 
 * Upon meeting the condition of maximum screen width of 400px the div element with the class name of movie will span to 100% of its width. As a result the users will only see 1 movie card displayed on the screen.
 
-![image](https://user-images.githubusercontent.com/32775876/233867391-5bc6b742-0d1a-4dc3-9901-fa8cb303e74d.png)
+`227      .movie {`
+
+`228        width: "100%";`
+
+`229        margin: 1rem;`
+
+`230      }`
 
 ***
 
