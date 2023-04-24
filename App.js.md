@@ -16,7 +16,7 @@
 
 `4      import searchIcon from './search.svg';`
 
-`5      import MovieCard from './MovieCard';``
+`5      import MovieCard from './MovieCard';`
 
 
 
