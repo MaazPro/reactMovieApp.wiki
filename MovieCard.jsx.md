@@ -21,6 +21,51 @@
 
 * The div tag on line 16 holds the span element which displays the movie type. Another element is the h3 tag which displays movie title.
 
-![image](https://user-images.githubusercontent.com/32775876/233865775-eafdfc29-cbf2-4f8b-89c8-27e37e79f0c8.png)
+`1      import React from "react";`
+
+`2      `
+
+`3      const MovieCard = ({movie})=>{`
+
+`4          return(`
+
+`5              <div className='movie'>`
+
+`6              <div>`
+
+`7                  <p>{movie.Year}</p>`
+
+`8              </div>`
+
+`9              `
+
+`10             <div>`
+
+`11                 <img src={movie.Poster !== 'N/A' ? movie.Poster : 'https://via.placeholder.com/400'}`
+
+`12                 alt = {movie.Title}`
+
+`13                 />`
+
+`14             </div>`
+
+`15     `
+
+`16             <div>`
+
+`17                 <span>{movie.Type}</span>`
+
+`18                 <h3>{movie.Title}</h3>`
+
+`19             </div>`
+
+`20         </div>`
+
+`21         )`
+
+`22     }`
+
+`23     export default MovieCard;`
+
 
 ***
