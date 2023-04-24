@@ -8,7 +8,11 @@
 
 * Imports the MovieCard jsx file which is the reusable movie card component.
 
-![image](https://user-images.githubusercontent.com/32775876/233739722-0312ba2f-e643-415c-9d95-1472ac68340d.png)
+`1      import React from 'react';
+2      import { useEffect, useState } from 'react';
+3      import './App.css';
+4      import searchIcon from './search.svg';
+5      import MovieCard from './MovieCard';`
 
 
 
