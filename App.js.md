@@ -9,6 +9,7 @@
 * Imports the MovieCard jsx file which is the reusable movie card component.
 
 `1      import React from 'react';`
+
 `2      import { useEffect, useState } from 'react';`
 1      import React from 'react';
 2      import { useEffect, useState } from 'react';
