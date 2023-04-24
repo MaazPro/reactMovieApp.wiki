@@ -114,7 +114,47 @@
 
 * Card card component is called on line 56.
 
-![image](https://user-images.githubusercontent.com/32775876/233865908-460fed5f-bfea-4a13-93c7-b24abf0b3e36.png)
+`49                 {`
+
+`50                     movies?.length > 0`
+
+`51                         ? (`
+
+`52                             <div className='container'>`
+
+`53                                 {/* <MovieCard movie={movies[0]}/> */}`
+
+`54                                 {`
+
+`55                                     movies.map((movie) => (`
+
+`56                                         <MovieCard movie={movie} />`
+
+`57                                     ))`
+
+`58                                 }`
+
+`59                             </div>`
+
+`60                         ) : (`
+
+`61                             <div className='empty'>`
+
+`62                                 <h2>No movies found</h2>`
+
+`63                             </div>`
+
+`64                         )`
+
+`65                 }`
+
+`66     `
+
+`67             </div>`
+
+`68         );`
+
+`69     }`
 
 ***
 
@@ -122,7 +162,7 @@
 
 * The initial state of the hook is empty because the value is passed to it from the input field.
 
-![image](https://user-images.githubusercontent.com/32775876/233865944-5ab65763-a3c9-482f-9bf0-5d648159cc2a.png)
+`22         const [searchTerm, setSearchTerm] = useState('');`
 
 ***
 
@@ -132,7 +172,29 @@
 
 * onChange event sets the value for the useState hook. This data is used as an argument to set the state value.
 
-![image](https://user-images.githubusercontent.com/32775876/233866001-b07ad812-25c4-45f4-b003-17f02215acc2.png)
+`37                 <div className='search'>`
+
+`38                     <input`
+
+`39                         placeholder='Search movies here'`
+
+`40                         value= {searchTerm}`
+
+`41                         onChange={(e) => setSearchTerm(e.target.value)}`
+
+`42                     />`
+
+`43                     <img`
+
+`44                         src={searchIcon}`
+
+`45                         alt="Search"`
+
+`46                         onClick={() => searchMovies(searchTerm)}`
+
+`47                     />`
+
+`48                 </div>`
 
 ***
 
@@ -142,13 +204,25 @@
 
 * event uses the  dynamic state. This changes the state as the button is clicked.
 
-![image](https://user-images.githubusercontent.com/32775876/233866137-c1ee9b30-b242-4104-bea6-de5d50ec07d7.png)
+`43                     <img`
+
+`44                         src={searchIcon}`
+
+`45                         alt="Search"`
+
+`46                         onClick={() => searchMovies(searchTerm)}`
+
+`47                     />`
 
 ***
 
 * The useEffect hook that accepts a callback function and an empty array. This hook sets the initial state when the page is refreshed.
 
-![image](https://user-images.githubusercontent.com/32775876/233866167-593afe6e-2bdf-4dc4-84b5-01e74034f394.png)
+`30         useEffect(() => {`
+
+`31             searchMovies('Avengers');`
+
+`32         }, []);`
 
 ***
 
