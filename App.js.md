@@ -49,7 +49,7 @@
 ***
 * Functional component named App.
 
-![image](https://user-images.githubusercontent.com/32775876/233740798-dd11957d-ecc0-4a33-8b37-ba36124f2fd8.png)
+`19     const App = () => {`
 
 
 ***
@@ -58,7 +58,7 @@
 
 * There are 2 useState hooks used in this project.
 
-![image](https://user-images.githubusercontent.com/32775876/233865299-eb52c731-565d-4dfe-8ed9-83094454bfeb.png)
+`21         const [movies, setMovies] = useState([]);`
 
 
 ***
@@ -75,7 +75,17 @@
 
 *  sets the initial state and fetches the movie data from the Api.
 
-![image](https://user-images.githubusercontent.com/32775876/233865351-90da84c9-7f3e-4ee4-8698-b4b67a28f9da.png)
+`23         const searchMovies = async (title) => {
+
+24             const response = await fetch(`${API_URL}&s=${title}`); // calling the API
+
+25             const data = await response.json();
+
+26             // console.log(data.Search);
+
+27             setMovies(data.Search);
+
+28         }`
 
 
 ***
