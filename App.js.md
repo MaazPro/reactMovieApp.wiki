@@ -12,16 +12,11 @@
 
 `2      import { useEffect, useState } from 'react';`
 
-`3      import './App.css';
+`3      import './App.css';`
 
-4      import searchIcon from './search.svg';
+`4      import searchIcon from './search.svg';`
 
-5      import MovieCard from './MovieCard';`
-
-1      import React from 'react';
-2      import { useEffect, useState } from 'react';
-
-6      
+`5      import MovieCard from './MovieCard';``
 
 
 
