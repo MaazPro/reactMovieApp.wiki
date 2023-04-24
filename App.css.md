@@ -24,7 +24,7 @@
 
 `9     `
  
-`10     :root {
+`10     :root {`
 
 `11       --font-roboto: "Roboto Slab", serif;`
 
