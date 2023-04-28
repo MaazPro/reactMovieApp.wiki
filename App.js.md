@@ -105,8 +105,7 @@
 * On line 55 the  function allows to map over an array and obtain single movie object in each iteration of the callback function. This allows to dynamically loop over movies array that is fetched from an Api. Each individual object is dynamically passed as a prop to movie card.
 
 * MovieCard card component is called on line 56.
-
-### 📄 src/App.js
+### if statement
 ```javascript
 49                 {
 50                     movies?.length > 0
