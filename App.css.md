@@ -225,17 +225,15 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * The font size is 1.25rem.
 
 * The font-family is set to the variable of --font-raleway which was defined earlier in the project.
-
-`101    .empty h2 {`
-
-`102      font-size: 1.25rem;`
-
-`103      color: #f9d3b4;`
-
-`104      font-family: var(--font-raleway);`
-
-`105    }`   
-
+### h1 tag embedded in empty class
+```css
+101    .empty h2 {
+102      font-size: 1.25rem;
+103      color: #f9d3b4;
+104      font-family: var(--font-raleway);
+105    }
+106    
+```
 ***
 
 * This targets the div with the class name of container.
@@ -251,25 +249,18 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * align-items: center; centers the child elements vertically within the container.
 
 * flex-wrap: wrap; allows the child elements to wrap to the next line if there is not enough horizontal space.
-
-`107    .container {`
-
-`108      width: 100%;`
-
-`109      margin-top: 3rem;`
-
-`110    `
-
-`111      display: flex;`
-
-`112      justify-content: center;`
-
-`113      align-items: center;`
-
-`114      flex-wrap: wrap;`
-
-`115    }`
-
+###container class
+```css
+107    .container {
+108      width: 100%;
+109      margin-top: 3rem;
+110    
+111      display: flex;
+112      justify-content: center;
+113      align-items: center;
+114      flex-wrap: wrap;
+115    }
+```
 ***
 
 * width: 310px: Sets the width of the element to 310 pixels.
@@ -289,33 +280,23 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * transition: all 0.4s cubic-bezier(0.175, 0.885, 0, 1): Specifies the property that will be transitioned (all) over a duration of 0.4 seconds using a cubic-bezier timing function.
 
 * box-shadow: 0px 13px 10px -7px rgba(0, 0, 0, 0.1): Adds a box shadow to the element, with a horizontal offset of 0 pixels, a vertical offset of 13 pixels, a blur radius of 10 pixels, a spread radius of -7 pixels, and a color of rgba(0, 0, 0, 0.1). This gives the element a subtle drop shadow effect.
-
-`117    .movie {`
-
-`118      width: 310px;`
-
-`119      height: 460px;`
-
-`120      margin: 1.5rem;`
-
-`121    `
-`122      position: relative;`
-
-`123      border-radius: 12px;`
-
-`124      overflow: hidden;`
-
-`125      border: none;`
-
-`126    `
-
-`127      transition: all 0.4s cubic-bezier(0.175, 0.885, 0, 1);`
-
-`128      box-shadow: 0px 13px 10px -7px rgba(0, 0, 0, 0.1);`
-
-`129    }`
-   
-
+###movie class
+```css
+117    .movie {
+118      width: 310px;
+119      height: 460px;
+120      margin: 1.5rem;
+121    
+122      position: relative;
+123      border-radius: 12px;
+124      overflow: hidden;
+125      border: none;
+126    
+127      transition: all 0.4s cubic-bezier(0.175, 0.885, 0, 1);
+128      box-shadow: 0px 13px 10px -7px rgba(0, 0, 0, 0.1);
+129    }
+130    
+``` 
 ***
 
 * This CSS rule selects the first div element within an element with the class of movie and applies the six attributes listed in the block.
@@ -331,24 +312,18 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * top: 0;: Positions the element at the top of its container.
 
 * color: #f9d3b4;: Sets the text color of the element to a light peach color.
-
-`131    .movie div:nth-of-type(1) {`
-
-`132      position: absolute;`
-
-`133      padding: 16px;`
-
-`134      width: 100%;`
-
-`135      opacity: 0;`
-
-`136      top: 0;`
-
-`137      color: #f9d3b4;`
-
-`138    }`
-    
-
+###div:nth-of-type(1)
+```css
+131    .movie div:nth-of-type(1) {
+132      position: absolute;
+133      padding: 16px;
+134      width: 100%;
+135      opacity: 0;
+136      top: 0;
+137      color: #f9d3b4;
+138    }
+139    
+```
 ***
 
 * The block of code adds the hover effects to the .movie element when a user hovers over it with their mouse.
@@ -356,16 +331,14 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * box-shadow: 0px 30px 18px -8px rgba(0, 0, 0, 0.1); adds a box shadow effect to the .movie element when the user hovers over it.
 
 * transform: scale(1.05, 1.05); scales up the size of the .movie element by 5% on both the X and Y axis, creating a zoom-in effect when the user hovers over it.
-
-`140    .movie:hover {`
-
-`141      box-shadow: 0px 30px 18px -8px rgba(0, 0, 0, 0.1);`
-
-`142      transform: scale(1.05, 1.05);`
-
-`143    }`
-
-
+### movie hover pseudo class
+```css
+140    .movie:hover {
+141      box-shadow: 0px 30px 18px -8px rgba(0, 0, 0, 0.1);
+142      transform: scale(1.05, 1.05);
+143    }
+144    
+```
 ***
 
 * This code is targeting the second div element inside the HTML element with the class "movie".
@@ -373,16 +346,14 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * width: 100%; sets the width of the second div to 100% of its container.
 
 * height: 100%; sets the height of the second div to 100% of its container.
-
-`145    .movie div:nth-of-type(2) {`
-
-`146      width: 100%;`
-
-`147      height: 100%;`
-
-`148    }`
-    
-
+###div:nth-of-type(2)
+```css
+145    .movie div:nth-of-type(2) {
+146      width: 100%;
+147      height: 100%;
+148    }
+149    
+```
 ***
 
 * This code selects the second div element inside the HTML element with class movie, and then applies a style to any img element that is a child of it.
@@ -390,15 +361,13 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * Specifically, it sets the height and width of the img to 100%, which means it will take up the entire height and width of its parent div element.
 
 * This ensures that the movie poster image will fill the entire div and be properly displayed.
-
-`150    .movie div:nth-of-type(2) img {`
-
-`151      height: 100%;`
-
-`152      width: 100%;`
-
-`153    }`
-
+###div:nth-of-type(2) img
+```css
+150    .movie div:nth-of-type(2) img {
+151      height: 100%;
+152      width: 100%;
+153    }
+```
 ***
 
 * This code is targeting the third div element inside the .movie.
@@ -412,64 +381,49 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * position: absolute;: Sets the position of the element as absolute, which allows it to be positioned relative to its closest positioned ancestor or to the containing block.
 
 * bottom: 0; right: 0; left: 0;: Positions the element at the bottom of its containing block and stretches it to fill the entire width of the containing block.
-
-`155    .movie div:nth-of-type(3) {`
-
-`156      z-index: 2;`
-
-`157      background-color: #343739;`
-
-`158      padding: 16px 24px 24px 24px;`
-
-`159    `
-
-`160      position: absolute;`
-
-`161      bottom: 0;`
-
-`162      right: 0;`
-
-`163      left: 0;`
-
-`164    }`
-
+###div:nth-of-type(3)
+```css
+155    .movie div:nth-of-type(3) {
+156      z-index: 2;
+157      background-color: #343739;
+158      padding: 16px 24px 24px 24px;
+159    
+160      position: absolute;
+161      bottom: 0;
+162      right: 0;
+163      left: 0;
+164    }
+```
 ***
 
 * This CSS code targets the span element inside the third div child element of the .movie element. It sets the font family to "Raleway" with a fallback to sans-serif if the font is not available. The text is transformed to uppercase with a font size of 13 pixels. The letter-spacing property specifies the space between each character. The font weight is set to 500 which is semi-bold and the color of the text is set to #f0f0f0 which is a light gray color.
-
-`166    .movie div:nth-of-type(3) span {`
-
-`167      font-family: "Raleway", sans-serif;`
-
-`168      text-transform: uppercase;`
-
-`169      font-size: 13px;`
-
-`170      letter-spacing: 2px;`
-
-`171      font-weight: 500;`
-
-`172      color: #f0f0f0;`
-
-`173    }`
-
+###div:nth-of-type(3) span
+```css
+166    .movie div:nth-of-type(3) span {
+167      font-family: "Raleway", sans-serif;
+168      text-transform: uppercase;
+169      font-size: 13px;
+170      letter-spacing: 2px;
+171      font-weight: 500;
+172      color: #f0f0f0;
+173    }
+```
 ***
 
 * movie div:nth-of-type(3) h3 uses CSS selectors to target the third h3 element inside a div element with the class name movie. The :nth-of-type(3) pseudo-class is used to select the third occurrence of the div element with the class name movie.
 
 * margin-top, font-family, and color are applied to the targeted h3 element. The margin-top property sets the top margin of the h3 element to 5 pixels, the font-family property specifies the font family to be used for the h3 element as "Roboto Slab",
 and the color property sets the color of the text inside the h3 element to #f9d3b4, which is a light shade of orange.
-
-`175    .movie div:nth-of-type(3) h3 {`
-
-`176      margin-top: 5px;`
-
-`177      font-family: "Roboto Slab", serif;`
-
-`178      color: #f9d3b4;`
-
-`179    }`
-
+###div:nth-of-type(3) h3
+```css
+174    
+175    .movie div:nth-of-type(3) h3 {
+176      margin-top: 5px;
+177      font-family: "Roboto Slab", serif;
+178      color: #f9d3b4;
+179    }
+180    
+```
 ***
 
 * movie:hover uses the :hover pseudo-class to select the div element with the class name movie when it is being hovered over by the user.
@@ -477,16 +431,14 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 * div:nth-of-type(2) further narrows down the selection by targeting the second occurrence of a div element inside the movie element.
 
 * The CSS properties height and opacity are then applied to the targeted div element. The height property sets the height of the div element to 100%, which will cause it to expand to the full height of its parent element. The opacity property sets the opacity of the div element to 0.3, which will make it slightly transparent.
-
-`181    .movie:hover div:nth-of-type(2) {`
-
-`182      height: 100%;`
-
-`183      opacity: 0.3;`
-
-`184    }`
-
-
+### div:nth-of-type(2)
+```css
+181    .movie:hover div:nth-of-type(2) {
+182      height: 100%;
+183      opacity: 0.3;
+184    }
+185    
+```
 ***
 
 * movie:hover uses the :hover pseudo-class to select the div element with the class name movie when it is being hovered over by the user.
@@ -494,14 +446,13 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 * The code div:nth-of-type(3) further narrows down the selection by targeting the third occurrence of a div element inside the movie element.
 
 * The CSS property background-color is then applied to the targeted div element, setting its background color to transparent.
-
-`186    .movie:hover div:nth-of-type(3) {`
-
-`187      background-color: transparent;`
-
-`188    }`
-
-
+###div:nth-of-type(3)
+```css
+186    .movie:hover div:nth-of-type(3) {
+187      background-color: transparent;
+188    }
+189    
+```
 ***
 
 * movie:hover uses the :hover pseudo-class to select the div element with the class name movie when it is being hovered over by the user.
@@ -509,111 +460,101 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 * The code div:nth-of-type(1) further narrows down the selection by targeting the first occurrence of a div element inside the movie element.
 
 * The CSS property opacity is then applied to the targeted div element, setting its opacity to 1. This will make the element fully opaque.
-
-`190    .movie:hover div:nth-of-type(1) {`
-
-`191      opacity: 1;`
-
-`192    }`
-   
-
+### div:nth-of-type(1)
+```css
+190    .movie:hover div:nth-of-type(1) {
+191      opacity: 1;
+192    }
+193    
+```
 ***
 
 * @media is a rule in CSS that enables to apply styles only when certain conditions are met. The condition is that the screen width must be less than or equal to 600 pixels.
-
-`194    @media screen and (max-width: 600px) {`
-
+###media query for (max-width: 600px)
+```css
+194    @media screen and (max-width: 600px) {
+```
 ***
 
 * Upon meeting the max-width limit of 600px this will implement the targetted class of .app. It will set its spacing from the top and bottom to 4rem. It will set the spacing from its right and left to 2rem.
-
-`195      .app {`
-
-`196        padding: 4rem 2rem;`
-
-`197      }`
-
+###.app class
+```css
+195      .app {
+196        padding: 4rem 2rem;
+197      }
+```
 ***
 
 * When the screen width is of 600px then the padding of the search class will be of 1rem from the top and bottom. And 1.75rem from the right and left.
 
 * It will the set its width to span the entire width of the screen. This is the reason why the user only sees the input field at the top of the screen to its maximum width.
-
-`199      .search {`
-
-`200        padding: 1rem 1.75rem;`
-
-`201        width: 100%;`
-
-`202      }`
-
+###.search class
+```css
+199      .search {
+200        padding: 1rem 1.75rem;
+201        width: 100%;
+202      }
+```
 ***
 
 * This targets the input field nested inside the div element with a class name of search. It sets its font size to 1rem.
-
-`204      .search input {`
-
-`205        font-size: 1rem;`
-
-`206      }`
+### input element
+```css
+204      .search input {
+205        font-size: 1rem;
+206      }
+```
 
 ***
 
 * This targets the img element nested inside of the search div. It is the icon on the side of the input field. The width and height of the icon is set to 20px once the screen width is of 600px.
-
-`208      .search img {`
-
-`209        width: 20px;`
-
-`210        height: 20px;`
-
-`211      }`
-
+###img element 
+```css
+208      .search img {
+209        width: 20px;
+210        height: 20px;
+211      }
+```
 ***
 
 * It sets the padding of the .app element to 4rem (4 times the value of the font-size of the element) at the top and bottom, and 1rem (1 times the value of the font-size of the element) on the left and right when the screen width is less than or equal to 400 pixels.
-    
-`214    @media screen and (max-width: 400px) {`
-
-`215      .app {`
-
-`216        padding: 4rem 1rem;`
-
-`217      }`
-    
-
+###media query for (max-width: 400px)     
+```css
+213    
+214    @media screen and (max-width: 400px) {
+215      .app {
+216        padding: 4rem 1rem;
+217      }
+218    
+```   
 ***
 
 * Here, screen refers to the device's screen, and max-width: 400px is a condition that specifies the maximum width of the screen that the styles within the media query should apply to. Here the the font size of the H1 tag will be set to 2rem once the condition of 400px of width of the screen is met.
-
-`219      h1 {`
-
-`220        font-size: 2rem;`
-
-`221      }`
-
+###h1 tag
+```css
+219      h1 {
+220        font-size: 2rem;
+221      }
+```
 ***
 
 * The margin space from the top of the div with the class name of container.
-
-`223      .container {`
-
-`224        margin-top: 2rem;`
-
-`225      }`
-
+###.container class
+```css
+223      .container {
+224        margin-top: 2rem;
+225      }
+```
 ***
 
 * Upon meeting the condition of maximum screen width of 400px the div element with the class name of movie will span to 100% of its width. As a result the users will only see 1 movie card displayed on the screen.
-
-`227      .movie {`
-
-`228        width: "100%";`
-
-`229        margin: 1rem;`
-
-`230      }`
-
+###movie class
+```css
+227      .movie {
+228        width: "100%";
+229        margin: 1rem;
+230      }
+```
 ***
 
 
