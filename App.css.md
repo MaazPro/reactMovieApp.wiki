@@ -205,7 +205,7 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * justify-content: center; centers the child elements horizontally within the container.
 
 * align-items: center; centers the child elements vertically within the container.
-###empty class
+### .empty class
 ```css
 92     .empty {
 93       width: 100%;
@@ -217,7 +217,6 @@ This means that there will be an additional space of 0.9 pixels between each cha
 99     }
 100    
 ```   
-
 ***
 
 * This targets the h2 element embeded inside the div with the class name of empty.
@@ -249,7 +248,7 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * align-items: center; centers the child elements vertically within the container.
 
 * flex-wrap: wrap; allows the child elements to wrap to the next line if there is not enough horizontal space.
-###container class
+### container class
 ```css
 107    .container {
 108      width: 100%;
@@ -280,7 +279,7 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * transition: all 0.4s cubic-bezier(0.175, 0.885, 0, 1): Specifies the property that will be transitioned (all) over a duration of 0.4 seconds using a cubic-bezier timing function.
 
 * box-shadow: 0px 13px 10px -7px rgba(0, 0, 0, 0.1): Adds a box shadow to the element, with a horizontal offset of 0 pixels, a vertical offset of 13 pixels, a blur radius of 10 pixels, a spread radius of -7 pixels, and a color of rgba(0, 0, 0, 0.1). This gives the element a subtle drop shadow effect.
-###movie class
+### .movie class
 ```css
 117    .movie {
 118      width: 310px;
@@ -312,7 +311,7 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * top: 0;: Positions the element at the top of its container.
 
 * color: #f9d3b4;: Sets the text color of the element to a light peach color.
-###div:nth-of-type(1)
+### div:nth-of-type(1)
 ```css
 131    .movie div:nth-of-type(1) {
 132      position: absolute;
@@ -346,7 +345,7 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * width: 100%; sets the width of the second div to 100% of its container.
 
 * height: 100%; sets the height of the second div to 100% of its container.
-###div:nth-of-type(2)
+### div:nth-of-type(2)
 ```css
 145    .movie div:nth-of-type(2) {
 146      width: 100%;
@@ -361,7 +360,7 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * Specifically, it sets the height and width of the img to 100%, which means it will take up the entire height and width of its parent div element.
 
 * This ensures that the movie poster image will fill the entire div and be properly displayed.
-###div:nth-of-type(2) img
+### div:nth-of-type(2) img 
 ```css
 150    .movie div:nth-of-type(2) img {
 151      height: 100%;
@@ -381,7 +380,7 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * position: absolute;: Sets the position of the element as absolute, which allows it to be positioned relative to its closest positioned ancestor or to the containing block.
 
 * bottom: 0; right: 0; left: 0;: Positions the element at the bottom of its containing block and stretches it to fill the entire width of the containing block.
-###div:nth-of-type(3)
+### div:nth-of-type(3)
 ```css
 155    .movie div:nth-of-type(3) {
 156      z-index: 2;
@@ -397,7 +396,7 @@ This means that there will be an additional space of 0.9 pixels between each cha
 ***
 
 * This CSS code targets the span element inside the third div child element of the .movie element. It sets the font family to "Raleway" with a fallback to sans-serif if the font is not available. The text is transformed to uppercase with a font size of 13 pixels. The letter-spacing property specifies the space between each character. The font weight is set to 500 which is semi-bold and the color of the text is set to #f0f0f0 which is a light gray color.
-###div:nth-of-type(3) span
+### div:nth-of-type(3) span
 ```css
 166    .movie div:nth-of-type(3) span {
 167      font-family: "Raleway", sans-serif;
@@ -414,7 +413,7 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * margin-top, font-family, and color are applied to the targeted h3 element. The margin-top property sets the top margin of the h3 element to 5 pixels, the font-family property specifies the font family to be used for the h3 element as "Roboto Slab",
 and the color property sets the color of the text inside the h3 element to #f9d3b4, which is a light shade of orange.
-###div:nth-of-type(3) h3
+### div:nth-of-type(3) h3
 ```css
 174    
 175    .movie div:nth-of-type(3) h3 {
@@ -446,7 +445,7 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 * The code div:nth-of-type(3) further narrows down the selection by targeting the third occurrence of a div element inside the movie element.
 
 * The CSS property background-color is then applied to the targeted div element, setting its background color to transparent.
-###div:nth-of-type(3)
+### div:nth-of-type(3)
 ```css
 186    .movie:hover div:nth-of-type(3) {
 187      background-color: transparent;
@@ -460,6 +459,7 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 * The code div:nth-of-type(1) further narrows down the selection by targeting the first occurrence of a div element inside the movie element.
 
 * The CSS property opacity is then applied to the targeted div element, setting its opacity to 1. This will make the element fully opaque.
+
 ### div:nth-of-type(1)
 ```css
 190    .movie:hover div:nth-of-type(1) {
@@ -470,14 +470,14 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 ***
 
 * @media is a rule in CSS that enables to apply styles only when certain conditions are met. The condition is that the screen width must be less than or equal to 600 pixels.
-###media query for (max-width: 600px)
+### media query for (max-width: 600px)
 ```css
 194    @media screen and (max-width: 600px) {
 ```
 ***
 
 * Upon meeting the max-width limit of 600px this will implement the targetted class of .app. It will set its spacing from the top and bottom to 4rem. It will set the spacing from its right and left to 2rem.
-###.app class
+### .app class
 ```css
 195      .app {
 196        padding: 4rem 2rem;
@@ -488,7 +488,7 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 * When the screen width is of 600px then the padding of the search class will be of 1rem from the top and bottom. And 1.75rem from the right and left.
 
 * It will the set its width to span the entire width of the screen. This is the reason why the user only sees the input field at the top of the screen to its maximum width.
-###.search class
+### .search class
 ```css
 199      .search {
 200        padding: 1rem 1.75rem;
