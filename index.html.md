@@ -3,3 +3,7 @@
 ***
 
 `31         <div id="root"></div>`
+
+### 📄 public/index.html
+```html
+31         <div id="root"></div>
