@@ -138,8 +138,10 @@
 
 * The initial state of the hook is empty because the value is passed to it from the input field.
 
-`22         const [searchTerm, setSearchTerm] = useState('');`
-
+### 📄 src/App.js
+```javascript
+22         const [searchTerm, setSearchTerm] = useState('');
+```
 ***
 
 * The input field on line 38 that takes in string values from the user.
@@ -148,30 +150,21 @@
 
 * onChange event sets the value for the useState hook. This data is used as an argument to set the state value.
 
-`37                 <div className='search'>`
-
-`38                     <input`
-
-`39                         placeholder='Search movies here'`
-
-`40                         value= {searchTerm}`
-
-`41                         onChange={(e) => setSearchTerm(e.target.value)}`
-
-`42                     />`
-
-`43                     <img`
-
-`44                         src={searchIcon}`
-
-`45                         alt="Search"`
-
-`46                         onClick={() => searchMovies(searchTerm)}`
-
-`47                     />`
-
-`48                 </div>`
-
+### 📄 src/App.js
+```javascript
+37                 <div className='search'>
+38                     <input
+39                         placeholder='Search movies here'
+40                         value= {searchTerm}
+41                         onChange={(e) => setSearchTerm(e.target.value)}
+42                     />
+43                     <img
+44                         src={searchIcon}
+45                         alt="Search"
+46                         onClick={() => searchMovies(searchTerm)}
+47                     />
+48                 </div>
+```
 ***
 
 * The image tag is the magnifying glass that is to the right of the input field.
@@ -180,26 +173,24 @@
 
 * event uses the  dynamic state. This changes the state as the button is clicked.
 
-`43                     <img`
-
-`44                         src={searchIcon}`
-
-`45                         alt="Search"`
-
-`46                         onClick={() => searchMovies(searchTerm)}`
-
-`47                     />`
-
+### 📄 src/App.js
+```javascript
+43                     <img
+44                         src={searchIcon}
+45                         alt="Search"
+46                         onClick={() => searchMovies(searchTerm)}
+47                     />
+```
 ***
 
 * The useEffect hook that accepts a callback function and an empty array. This hook sets the initial state when the page is refreshed.
 
-`30         useEffect(() => {`
-
-`31             searchMovies('Avengers');`
-
-`32         }, []);`
-
+### 📄 src/App.js
+```javascript
+30         useEffect(() => {
+31             searchMovies('Avengers');
+32         }, []);
+```
 ***
 
 
