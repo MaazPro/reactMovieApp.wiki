@@ -20,7 +20,8 @@
 *  If the image is not available a place holder image is displayed in its place. Otherwise only the movie title is displayed.
 
 * The div tag on line 16 holds the span element which displays the movie type. Another element is the h3 tag which displays movie title.
-###Movie card component
+
+### Movie card component
 ```javascript
 1      import React from "react";
 2      
