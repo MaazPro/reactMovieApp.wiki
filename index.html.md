@@ -2,6 +2,6 @@
 
 ***
 
-### 📄 public/index.html
+### root div
 ```html
 31         <div id="root"></div>
