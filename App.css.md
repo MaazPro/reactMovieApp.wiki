@@ -34,7 +34,7 @@
 This means that the body element will have the Roboto Slab font family applied to it.
 
 * The background-color property is set to #212426, which is a dark gray color value. This will set the background color of the body element to a dark gray color.
-###body 
+### body tag
 ```css
 15     body {
 16       font-family: var(--font-roboto);
