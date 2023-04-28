@@ -4,7 +4,6 @@
 
 * The border-box value for box-sizing makes sure that the total width and height of an element include its content, padding, and border.
 ### Default properties
-### 📄 src/App.css
 ```css
 3      
 4      * {
@@ -19,7 +18,6 @@
 
 * --font-roboto and --font-raleway are defined as variables with the values "Roboto Slab", serif and "Raleway", sans-serif which can be used throughout the document.
 ### :root
-### 📄 src/App.css
 ```css
 9      
 10     :root {
@@ -37,7 +35,6 @@ This means that the body element will have the Roboto Slab font family applied t
 
 * The background-color property is set to #212426, which is a dark gray color value. This will set the background color of the body element to a dark gray color.
 ###body 
-### 📄 src/App.css
 ```css
 15     body {
 16       font-family: var(--font-roboto);
@@ -60,7 +57,6 @@ This means that the body element will have the Roboto Slab font family applied t
 
 * By using the display: flex and other flex properties, this CSS code snippet creates a flexible and responsive layout for the .app element, making it easy to center and stack content vertically within the element.
 ###.app class
-### 📄 src/App.css
 ```css
 20     .app {
 21       padding: 4rem;
@@ -95,7 +91,6 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * width: fit-content; sets the width of the h1 element to the minimum width required to fit the content of the element. This ensures that the gradient background color is applied only to the width of the text and not the entire element.
 ###h1
-### 📄 src/App.css
 ```css
 29     h1 {
 30       font-size: 3rem;
@@ -133,7 +128,6 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * box-shadow is a CSS property that adds a shadow effect to an element. It works similarly to -webkit-box-shadow, but without the vendor-specific prefix.
 ### .search class
-### 📄 src/App.css
 ```css
 43     .search {
 44       width: 71%;
@@ -170,7 +164,6 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * The backgroud color is set to the hex value of #1f2123.
 ###input element
-### 📄 src/App.css
 ```css
 58     .search input {
 59       flex: 1;
@@ -191,7 +184,6 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * The cursor property allows the mouse to change to a pointer when it hovers over the image.
 ### image element
-### 📄 src/App.css
 ```css
 71     .search img {
 72       width: 35px;
@@ -214,7 +206,6 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * align-items: center; centers the child elements vertically within the container.
 ###empty class
-### 📄 src/App.css
 ```css
 92     .empty {
 93       width: 100%;
