@@ -56,7 +56,7 @@ This means that the body element will have the Roboto Slab font family applied t
 * The flex-direction property is set to column, which means that the flex items will be stacked vertically within the .app element, as opposed to horizontally.
 
 * By using the display: flex and other flex properties, this CSS code snippet creates a flexible and responsive layout for the .app element, making it easy to center and stack content vertically within the element.
-###.app class
+### .app class
 ```css
 20     .app {
 21       padding: 4rem;
@@ -90,7 +90,7 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * webkit-text-fill-color: transparent; is another webkit-based property that sets the color of the text to transparent so that it becomes invisible, revealing the gradient background color beneath it.
 
 * width: fit-content; sets the width of the h1 element to the minimum width required to fit the content of the element. This ensures that the gradient background color is applied only to the width of the text and not the entire element.
-###h1
+### h1 tag
 ```css
 29     h1 {
 30       font-size: 3rem;
