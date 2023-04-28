@@ -4,35 +4,30 @@
 
 * The border-box value for box-sizing makes sure that the total width and height of an element include its content, padding, and border.
 
-`3      `
-
-`4      * {`
-
-`5        margin: 0;`
-
-`6        border: 0;`
-
-`7        box-sizing: border-box;`
-
-`8      }`
-
+### 📄 src/App.css
+```css
+3      
+4      * {
+5        margin: 0;
+6        border: 0;
+7        box-sizing: border-box;
+8      }
+```
 ***
 
 * The :root pseudo-class targets the root html element of the document. This is wrapper div that holds all the html elements.
 
 * --font-roboto and --font-raleway are defined as variables with the values "Roboto Slab", serif and "Raleway", sans-serif which can be used throughout the document.
 
-`9     `
- 
-`10     :root {`
-
-`11       --font-roboto: "Roboto Slab", serif;`
-
-`12       --font-raleway: "Raleway", sans-serif;`
-
-`13     }`
-
-
+### 📄 src/App.css
+```css
+9      
+10     :root {
+11       --font-roboto: "Roboto Slab", serif;
+12       --font-raleway: "Raleway", sans-serif;
+13     }
+14     
+```
 ***
 
 * This targetted element "body" sets the font-family and background-color properties for the body element.
@@ -42,14 +37,13 @@ This means that the body element will have the Roboto Slab font family applied t
 
 * The background-color property is set to #212426, which is a dark gray color value. This will set the background color of the body element to a dark gray color.
 
-`15     body {`
-
-`16       font-family: var(--font-roboto);`
-
-`17       background-color: #212426;`
-
-`18     }`
-
+### 📄 src/App.css
+```css
+15     body {
+16       font-family: var(--font-roboto);
+17       background-color: #212426;
+18     }
+```
 ***
 
 * The .app element with a flex layout and centers and stacks its content, making it more responsive and visually appealing.
@@ -66,22 +60,18 @@ This means that the body element will have the Roboto Slab font family applied t
 
 * By using the display: flex and other flex properties, this CSS code snippet creates a flexible and responsive layout for the .app element, making it easy to center and stack content vertically within the element.
 
-`20     .app {`
-
-`21       padding: 4rem;`
-
-`22     `
-
-`23       display: flex;`
-
-`24       justify-content: center;`
-
-`25       align-items: center;`
-
-`26       flex-direction: column;`
-
-`27     }`
-
+### 📄 src/App.css
+```css
+20     .app {
+21       padding: 4rem;
+22     
+23       display: flex;
+24       justify-content: center;
+25       align-items: center;
+26       flex-direction: column;
+27     }
+28     
+```
 ***
 
 * The font size of the h1 tag is set to 3rem.
@@ -105,32 +95,22 @@ This means that there will be an additional space of 0.9 pixels between each cha
 
 * width: fit-content; sets the width of the h1 element to the minimum width required to fit the content of the element. This ensures that the gradient background color is applied only to the width of the text and not the entire element.
 
-`29     h1 {`
-
-`30       font-size: 3rem;`
-
-`31       letter-spacing: 0.9px;`
-
-`32       background: linear-gradient(`
-
-`33         90deg,`
-
-`34         rgba(249, 211, 180, 1) 0%,`
-
-`35         rgba(249, 211, 180, 0) 100%`
-
-`36       );`
-
-`37       background-clip: text;`
-
-`38       -webkit-background-clip: text;`
-
-`39       -webkit-text-fill-color: transparent;`
-
-`40       width: fit-content;`
-
-`41     }`
-
+### 📄 src/App.css
+```css
+29     h1 {
+30       font-size: 3rem;
+31       letter-spacing: 0.9px;
+32       background: linear-gradient(
+33         90deg,
+34         rgba(249, 211, 180, 1) 0%,
+35         rgba(249, 211, 180, 0) 100%
+36       );
+37       background-clip: text;
+38       -webkit-background-clip: text;
+39       -webkit-text-fill-color: transparent;
+40       width: fit-content;
+41     }
+```
 ***
 
 * This targets the search div. It sets its width to 71% of the screen size.
@@ -152,35 +132,24 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * -webkit-box-shadow is a CSS property that adds a shadow effect to an element. It is a vendor-specific prefix for webkit-based browsers, such as Safari and Chrome.
 
 * box-shadow is a CSS property that adds a shadow effect to an element. It works similarly to -webkit-box-shadow, but without the vendor-specific prefix.
-
-`43     .search {`
-
-`44       width: 71%;`
-
-`45       margin: 4rem 0 2rem;`
-
-`46     `
-
-`47       display: flex;`
-
-`48       align-items: center;`
-
-`49       justify-content: center;`
-
-`50     `
-
-`51       padding: 1.5rem 1.75rem;`
-
-`52       border-radius: 3rem;`
-
-`53       background: #1f2123;`
-
-`54       -webkit-box-shadow: 5px 5px 7px #1c1d1f, -5px -5px 7px #222527;`
-
-`55       box-shadow: 5px 5px 7px #1c1d1f, -5px -5px 7px #222527;`
-
-`56     }`
-
+### .search class
+### 📄 src/App.css
+```css
+43     .search {
+44       width: 71%;
+45       margin: 4rem 0 2rem;
+46     
+47       display: flex;
+48       align-items: center;
+49       justify-content: center;
+50     
+51       padding: 1.5rem 1.75rem;
+52       border-radius: 3rem;
+53       background: #1f2123;
+54       -webkit-box-shadow: 5px 5px 7px #1c1d1f, -5px -5px 7px #222527;
+55       box-shadow: 5px 5px 7px #1c1d1f, -5px -5px 7px #222527;
+56     }
+```
 ***
 
 * This is targetting the embeded input element inside of the search div. flex: 1 is being applied to the input element within the .search class, which means that the input element will grow and shrink to fill the available horizontal space within the .search element.
