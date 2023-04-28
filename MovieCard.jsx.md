@@ -21,7 +21,7 @@
 
 * The div tag on line 16 holds the span element which displays the movie type. Another element is the h3 tag which displays movie title.
 
-### 📄 src/MovieCard.jsx
+###MovieCard component
 ```javascript
 1      import React from "react";
 2      
