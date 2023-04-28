@@ -21,7 +21,7 @@
 
 * The api url that is used to access data from the api with the key. This url is used from within the component to fetch data.
 
-### 📄 src/App.js
+### api url
 ```javascript
 7      const API_URL = 'https://www.omdbapi.com/?i=tt3896198&apikey=6872dc01';
 8      
@@ -30,7 +30,7 @@
 
 * Static data that is used for testing. This data is extracted from the api.
 
-### 📄 src/App.js
+### test data movie1 object
 ```javascript
 10     const movie1 = {
 11         "Title": "Amazing Spiderman Syndrome",
@@ -43,7 +43,7 @@
 ***
 * Functional component named App.
 
-### 📄 src/App.js
+### App component
 ```javascript
 19     const App = () => {
 ```
@@ -53,7 +53,7 @@
 
 * There are 2 useState hooks used in this project.
 
-### 📄 src/App.js
+### useState hook
 ```javascript
 20     
 21         const [movies, setMovies] = useState([]);
@@ -72,7 +72,7 @@
 
 *  sets the initial state and fetches the movie data from the Api.
 
-### 📄 src/App.js
+### searchMovies objects to capture data
 ```javascript
 23         const searchMovies = async (title) => {
 24             const response = await fetch(`${API_URL}&s=${title}`); // calling the API
@@ -87,7 +87,7 @@
 
 * Header of the page that is displayed at the top.
 
-### 📄 src/App.js
+### root container 
 ```javascript
 33         return (
 34             <div className='app'>
@@ -96,17 +96,15 @@
 ```
 ***
 
-* This code block here calls the described earlier.
+* This code block here calls the component described earlier.
 
-* This" " is an if statement that checks if the length is greater than 0. If it evaluates to true then the movie card is rendered on the screen.
+* This "movies?.length > 0" is an if statement that checks if the length is greater than 0. If it evaluates to true then the movie card is rendered on the screen.
 
-* Else block of the if statement. If the condition evaluates to false then this block of code  is triggered.
+* On line 60 is the "else" block of the if statement. If the condition evaluates to false then this block of code is triggered.
 
-* The  function allows to map over an array and obtain single movie object in each iteration of the callback function.
+* On line 55 the  function allows to map over an array and obtain single movie object in each iteration of the callback function. This allows to dynamically loop over movies array that is fetched from an Api. Each individual object is dynamically passed as a prop to movie card.
 
-* This allows to dynamically loop over movies array that is fetched from an Api. Each individual object is dynamically passed as a prop to movie card.
-
-* Card card component is called on line 56.
+* MovieCard card component is called on line 56.
 
 ### 📄 src/App.js
 ```javascript
@@ -138,7 +136,7 @@
 
 * The initial state of the hook is empty because the value is passed to it from the input field.
 
-### 📄 src/App.js
+### Second useState hook
 ```javascript
 22         const [searchTerm, setSearchTerm] = useState('');
 ```
@@ -150,7 +148,7 @@
 
 * onChange event sets the value for the useState hook. This data is used as an argument to set the state value.
 
-### 📄 src/App.js
+### .search class and its embedded elements
 ```javascript
 37                 <div className='search'>
 38                     <input
@@ -173,7 +171,7 @@
 
 * event uses the  dynamic state. This changes the state as the button is clicked.
 
-### 📄 src/App.js
+### img element
 ```javascript
 43                     <img
 44                         src={searchIcon}
@@ -185,7 +183,7 @@
 
 * The useEffect hook that accepts a callback function and an empty array. This hook sets the initial state when the page is refreshed.
 
-### 📄 src/App.js
+### initial state of the useEffect hook
 ```javascript
 30         useEffect(() => {
 31             searchMovies('Avengers');
