@@ -108,48 +108,30 @@
 
 * Card card component is called on line 56.
 
-`49                 {`
-
-`50                     movies?.length > 0`
-
-`51                         ? (`
-
-`52                             <div className='container'>`
-
-`53                                 {/* <MovieCard movie={movies[0]}/> */}`
-
-`54                                 {`
-
-`55                                     movies.map((movie) => (`
-
-`56                                         <MovieCard movie={movie} />`
-
-`57                                     ))`
-
-`58                                 }`
-
-`59                             </div>`
-
-`60                         ) : (`
-
-`61                             <div className='empty'>`
-
-`62                                 <h2>No movies found</h2>`
-
-`63                             </div>`
-
-`64                         )`
-
-`65                 }`
-
-`66     `
-
-`67             </div>`
-
-`68         );`
-
-`69     }`
-
+### 📄 src/App.js
+```javascript
+49                 {
+50                     movies?.length > 0
+51                         ? (
+52                             <div className='container'>
+53                                 {/* <MovieCard movie={movies[0]}/> */}
+54                                 {
+55                                     movies.map((movie) => (
+56                                         <MovieCard movie={movie} />
+57                                     ))
+58                                 }
+59                             </div>
+60                         ) : (
+61                             <div className='empty'>
+62                                 <h2>No movies found</h2>
+63                             </div>
+64                         )
+65                 }
+66     
+67             </div>
+68         );
+69     }
+```
 ***
 
 * The second useState hook is used for the search functionality.
