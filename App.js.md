@@ -8,19 +8,15 @@
 
 * Imports the MovieCard jsx file which is the reusable movie card component.
 
-`1      import React from 'react';`
-
-`2      import { useEffect, useState } from 'react';`
-
-`3      import './App.css';`
-
-`4      import searchIcon from './search.svg';`
-
-`5      import MovieCard from './MovieCard';`
-
-
-
-
+### 📄 src/App.js
+```javascript
+1      import React from 'react';
+2      import { useEffect, useState } from 'react';
+3      import './App.css';
+4      import searchIcon from './search.svg';
+5      import MovieCard from './MovieCard';
+6      
+```
 ***
 
 * The api url that is used to access data from the api with the key. This url is used from within the component to fetch data.
