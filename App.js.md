@@ -8,7 +8,7 @@
 
 * Imports the MovieCard jsx file which is the reusable movie card component.
 
-### 📄 src/App.js
+### imports
 ```javascript
 1      import React from 'react';
 2      import { useEffect, useState } from 'react';
