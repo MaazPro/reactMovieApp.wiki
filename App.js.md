@@ -21,42 +21,43 @@
 
 * The api url that is used to access data from the api with the key. This url is used from within the component to fetch data.
 
-`7      const API_URL = 'https://www.omdbapi.com/?i=tt3896198&apikey=6872dc01';`
-
+### 📄 src/App.js
+```javascript
+7      const API_URL = 'https://www.omdbapi.com/?i=tt3896198&apikey=6872dc01';
+8      
+```
 ***
 
 * Static data that is used for testing. This data is extracted from the api.
 
-`10     const movie1 = {`
-
-`11         "Title": "Amazing Spiderman Syndrome",`
-
-`12         "Year": "2012",`
-
-`13         "imdbID": "tt2586634",`
-
-`14         "Type": "movie",`
-
-`15         "Poster": "N/A"`
-
-`16     }`
-
-
+### 📄 src/App.js
+```javascript
+10     const movie1 = {
+11         "Title": "Amazing Spiderman Syndrome",
+12         "Year": "2012",
+13         "imdbID": "tt2586634",
+14         "Type": "movie",
+15         "Poster": "N/A"
+16     }
+```
 ***
 * Functional component named App.
 
-`19     const App = () => {`
-
-
+### 📄 src/App.js
+```javascript
+19     const App = () => {
+```
 ***
 
 * Use State hook.
 
 * There are 2 useState hooks used in this project.
 
-`21         const [movies, setMovies] = useState([]);`
-
-
+### 📄 src/App.js
+```javascript
+20     
+21         const [movies, setMovies] = useState([]);
+```
 ***
 
 * Use State hook.
@@ -71,31 +72,28 @@
 
 *  sets the initial state and fetches the movie data from the Api.
 
-`23         const searchMovies = async (title) => {`
-
-`24             const response = await fetch(`${API_URL}&s=${title}`); // calling the API`
-
-`25             const data = await response.json();`
-
-`26             // console.log(data.Search);`
-
-`27             setMovies(data.Search);`
-
-`28         }`
-
-
+### 📄 src/App.js
+```javascript
+23         const searchMovies = async (title) => {
+24             const response = await fetch(`${API_URL}&s=${title}`); // calling the API
+25             const data = await response.json();
+26             // console.log(data.Search);
+27             setMovies(data.Search);
+28         }
+```
 ***
+
 * This div is the root container that holds all the elements.
 
 * Header of the page that is displayed at the top.
 
-`33         return (`
-
-`34             <div className='app'>`
-
-`35                 <h1>Movies</h1>`
-
-
+### 📄 src/App.js
+```javascript
+33         return (
+34             <div className='app'>
+35                 <h1>Movies</h1>
+36     
+```
 ***
 
 * This code block here calls the described earlier.
