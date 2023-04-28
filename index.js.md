@@ -11,4 +11,7 @@
 
 * Imports the 'App.js' file.
 
-`4      import App from './App';`
+### 📄 src/index.js
+```javascript
+4      import App from './App';
+```
