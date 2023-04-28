@@ -508,7 +508,7 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 ***
 
 * This targets the img element nested inside of the search div. It is the icon on the side of the input field. The width and height of the icon is set to 20px once the screen width is of 600px.
-###img element 
+### img element
 ```css
 208      .search img {
 209        width: 20px;
@@ -518,7 +518,7 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 ***
 
 * It sets the padding of the .app element to 4rem (4 times the value of the font-size of the element) at the top and bottom, and 1rem (1 times the value of the font-size of the element) on the left and right when the screen width is less than or equal to 400 pixels.
-###media query for (max-width: 400px)     
+### media query for (max-width: 400px)    
 ```css
 213    
 214    @media screen and (max-width: 400px) {
@@ -530,7 +530,7 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 ***
 
 * Here, screen refers to the device's screen, and max-width: 400px is a condition that specifies the maximum width of the screen that the styles within the media query should apply to. Here the the font size of the H1 tag will be set to 2rem once the condition of 400px of width of the screen is met.
-###h1 tag
+### h1 tag
 ```css
 219      h1 {
 220        font-size: 2rem;
@@ -539,7 +539,7 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 ***
 
 * The margin space from the top of the div with the class name of container.
-###.container class
+### .container class
 ```css
 223      .container {
 224        margin-top: 2rem;
@@ -548,7 +548,7 @@ and the color property sets the color of the text inside the h3 element to #f9d3
 ***
 
 * Upon meeting the condition of maximum screen width of 400px the div element with the class name of movie will span to 100% of its width. As a result the users will only see 1 movie card displayed on the screen.
-###movie class
+### movie class
 ```css
 227      .movie {
 228        width: "100%";
