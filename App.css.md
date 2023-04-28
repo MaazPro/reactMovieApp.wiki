@@ -3,7 +3,7 @@
 * The box-sizing property allows to define how the dimensions of an element are calculated, taking into account its padding and border.
 
 * The border-box value for box-sizing makes sure that the total width and height of an element include its content, padding, and border.
-
+### Default properties
 ### 📄 src/App.css
 ```css
 3      
@@ -18,7 +18,7 @@
 * The :root pseudo-class targets the root html element of the document. This is wrapper div that holds all the html elements.
 
 * --font-roboto and --font-raleway are defined as variables with the values "Roboto Slab", serif and "Raleway", sans-serif which can be used throughout the document.
-
+### :root
 ### 📄 src/App.css
 ```css
 9      
@@ -36,7 +36,7 @@
 This means that the body element will have the Roboto Slab font family applied to it.
 
 * The background-color property is set to #212426, which is a dark gray color value. This will set the background color of the body element to a dark gray color.
-
+###body 
 ### 📄 src/App.css
 ```css
 15     body {
@@ -59,7 +59,7 @@ This means that the body element will have the Roboto Slab font family applied t
 * The flex-direction property is set to column, which means that the flex items will be stacked vertically within the .app element, as opposed to horizontally.
 
 * By using the display: flex and other flex properties, this CSS code snippet creates a flexible and responsive layout for the .app element, making it easy to center and stack content vertically within the element.
-
+###.app class
 ### 📄 src/App.css
 ```css
 20     .app {
@@ -94,7 +94,7 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * webkit-text-fill-color: transparent; is another webkit-based property that sets the color of the text to transparent so that it becomes invisible, revealing the gradient background color beneath it.
 
 * width: fit-content; sets the width of the h1 element to the minimum width required to fit the content of the element. This ensures that the gradient background color is applied only to the width of the text and not the entire element.
-
+###h1
 ### 📄 src/App.css
 ```css
 29     h1 {
@@ -169,48 +169,37 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * The color of the font is set to the hex value of #a1a1a1.
 
 * The backgroud color is set to the hex value of #1f2123.
-
-`58     .search input {`
-
-`59       flex: 1;`
-
-`60       border: none;`
-
-`61       font-size: 1.5rem;`
-
-`62       font-family: var(--font-raleway);`
-
-`63       font-weight: 500;`
-
-`64       padding-right: 1rem;`
-
-`65     `
-`66       outline: none;`
-
-`67       color: #a1a1a1;`
-
-`68       background: #1f2123;`
-
-`69     }`
-
+###input element
+### 📄 src/App.css
+```css
+58     .search input {
+59       flex: 1;
+60       border: none;
+61       font-size: 1.5rem;
+62       font-family: var(--font-raleway);
+63       font-weight: 500;
+64       padding-right: 1rem;
+65     
+66       outline: none;
+67       color: #a1a1a1;
+68       background: #1f2123;
+69     }
+```
 ***
 
 * This class target the image. The width and height of the image is set to 35px.
 
 * The cursor property allows the mouse to change to a pointer when it hovers over the image.
-
-`71     .search img {`
-
-`72       width: 35px;`
-
-`73       height: 35px;`
-
-`74       cursor: pointer;`
-
-`75     }`
-
-`76     `
-
+### image element
+### 📄 src/App.css
+```css
+71     .search img {
+72       width: 35px;
+73       height: 35px;
+74       cursor: pointer;
+75     }
+76     
+```
 ***
 
 * This target the class name of empty.
@@ -224,23 +213,19 @@ This means that there will be an additional space of 0.9 pixels between each cha
 * justify-content: center; centers the child elements horizontally within the container.
 
 * align-items: center; centers the child elements vertically within the container.
-
-`92     .empty {`
-
-`93       width: 100%;`
-
-`94       margin-top: 3rem;`
-
-`95     `
-
-`96       display: flex;`
-
-`97       justify-content: center;`
-
-`98       align-items: center;`
-
-`99     }`
-   
+###empty class
+### 📄 src/App.css
+```css
+92     .empty {
+93       width: 100%;
+94       margin-top: 3rem;
+95     
+96       display: flex;
+97       justify-content: center;
+98       align-items: center;
+99     }
+100    
+```   
 
 ***
 
