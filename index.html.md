@@ -6,5 +6,4 @@
 ```html
 31         <div id="root"></div>
 
-`31         <div id="root"></div>
-32         <!--`
+
