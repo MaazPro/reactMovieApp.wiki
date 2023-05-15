@@ -8,6 +8,8 @@
 
 * Imports the MovieCard jsx file which is the reusable movie card component.
 
+
+
 ### imports
 ```javascript
 1      import React from 'react';
